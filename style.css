@@ -1,0 +1,113 @@
+/* Importação das fontes sugeridas */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Rye&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Cinzel', serif;
+    background: linear-gradient(135deg, #8B4513 0%, #D2691E 50%, #CD853F 100%);
+    color: #2F1B14;
+    min-height: 100vh;
+}
+
+h1 {
+    font-family: 'Rye', cursive;
+    color: #8B4513;
+    text-align: center;
+    margin-top: 32px;
+    letter-spacing: 2px;
+    text-shadow: 1px 2px 8px #F5DEB3;
+}
+
+#localizacoes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    margin: 32px auto 24px auto;
+    max-width: 1100px;
+}
+
+.card {
+    background: linear-gradient(145deg, #F5DEB3, #DEB887);
+    border: 2px solid #8B4513;
+    border-radius: 18px;
+    box-shadow: 0 4px 16px rgba(139, 69, 19, 0.15);
+    padding: 24px 28px;
+    width: 260px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    color: #654321;
+    font-family: 'Cinzel', serif;
+    position: relative;
+    cursor: pointer;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+    
+
+body {
+    margin: 0;
+    font-family: 'Cinzel', serif;
+    background: linear-gradient(135deg, #8B4513 0%, #D2691E 50%, #CD853F 100%);
+    color: #2F1B14;
+    min-height: 100vh;
+    background-image: url(img/Teste.png);
+    background-size: cover;
+}
+
+h1 {
+    font-family: 'Rye', cursive;
+    color: #8B4513;
+    text-align: center;
+    margin-top: 32px;
+    letter-spacing: 2px;
+    text-shadow: 1px 2px  4px #000000;
+}
+
+#localizacoes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    margin: 32px auto 24px auto;
+    max-width: 1100px;
+}
+
+.card {
+    background: linear-gradient(145deg, #F5DEB3, #DEB887);
+    border: 2px solid #8B4513;
+    border-radius: 18px;
+    box-shadow: 0 4px 16px rgba(139, 69, 19, 0.15);
+    padding: 24px 28px;
+    width: 260px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    color: #654321;
+    font-family: 'Cinzel', serif;
+    position: relative;
+    
+}
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 24px rgba(139, 69, 19, 0.2);
+}
+
+#map{
+    height: 333px;
+    margin: 20px;
+    border: #2F1B14 2px solid;
+    border-radius: 5px;
+}
+
+p {
+    text-align: center;
+    font-family: 'Rye', cursive;
+    color: #8B4513;
+    margin: 0;
+    font-size: 18px;
+}
+h1{
+    margin: 0;
+}
